@@ -1,0 +1,36 @@
+COMMAND: python -m pytest tests/test_rag_evaluator.py -v --tb=short
+================================================================================
+
+RETURN CODE: 0
+
+STDOUT:
+============================= test session starts =============================
+platform win32 -- Python 3.14.3, pytest-9.0.2, pluggy-1.6.0 -- C:\MyData\Software\AI\kimi-ai-evaluation-framework\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: c:\MyData\Software\AI\kimi-ai-evaluation-framework
+plugins: allure-pytest-2.15.3, anyio-4.12.1, langsmith-0.7.5, locust-2.43.3, asyncio-1.3.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 17 items
+
+tests/test_rag_evaluator.py::test_rag_evaluator_initialization PASSED    [  5%]
+tests/test_rag_evaluator.py::test_evaluate_retrieval_no_docs PASSED      [ 11%]
+tests/test_rag_evaluator.py::test_evaluate_retrieval_with_docs PASSED    [ 17%]
+tests/test_rag_evaluator.py::test_evaluate_retrieval_low_scores PASSED   [ 23%]
+tests/test_rag_evaluator.py::test_evaluate_retrieval_single_source PASSED [ 29%]
+tests/test_rag_evaluator.py::test_detect_hallucination_no_hallucination PASSED [ 35%]
+tests/test_rag_evaluator.py::test_detect_hallucination_with_hallucination PASSED [ 41%]
+tests/test_rag_evaluator.py::test_detect_hallucination_medium_risk PASSED [ 47%]
+tests/test_rag_evaluator.py::test_detect_hallucination_error_handling PASSED [ 52%]
+tests/test_rag_evaluator.py::test_evaluate_answer_completeness_no_aspects PASSED [ 58%]
+tests/test_rag_evaluator.py::test_evaluate_answer_completeness_all_covered PASSED [ 64%]
+tests/test_rag_evaluator.py::test_evaluate_answer_completeness_partial_coverage PASSED [ 70%]
+tests/test_rag_evaluator.py::test_evaluate_answer_completeness_no_coverage PASSED [ 76%]
+tests/test_rag_evaluator.py::test_full_rag_evaluation PASSED             [ 82%]
+tests/test_rag_evaluator.py::test_full_rag_evaluation_poor_quality PASSED [ 88%]
+tests/test_rag_evaluator.py::test_recommendations_good_system PASSED     [ 94%]
+tests/test_rag_evaluator.py::test_evaluate_retrieval_score_distribution PASSED [100%]
+
+============================= 17 passed in 0.77s ==============================
+
+
+STDERR:

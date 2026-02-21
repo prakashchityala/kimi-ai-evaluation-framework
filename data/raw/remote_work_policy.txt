@@ -1,0 +1,36 @@
+
+Company Remote Work Policy
+
+Effective Date: January 1, 2024
+
+1. Eligibility
+All full-time employees who have completed their probationary period (90 days) are eligible for remote work arrangements.
+
+2. Work Hours
+Remote employees must maintain core working hours from 10:00 AM to 3:00 PM in their local time zone. 
+Total weekly hours must equal 40 hours.
+
+3. Equipment
+The company will provide:
+- Laptop computer
+- External monitor
+- Keyboard and mouse
+- Headset for meetings
+
+Employees are responsible for maintaining a secure internet connection.
+
+4. Security Requirements
+- Use company VPN for all work activities
+- Enable full-disk encryption on company devices
+- Participate in quarterly security training
+- Report security incidents within 24 hours
+
+5. Performance Expectations
+Remote employees are expected to:
+- Attend all scheduled meetings via video
+- Respond to messages within 2 hours during work hours
+- Meet all project deadlines
+- Maintain productivity metrics comparable to in-office work
+
+6. Termination of Remote Work
+The company reserves the right to terminate remote work arrangements if performance standards are not met or security policies are violated.

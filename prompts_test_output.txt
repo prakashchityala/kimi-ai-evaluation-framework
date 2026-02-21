@@ -1,0 +1,67 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.3, pytest-9.0.2, pluggy-1.6.0 -- C:\MyData\Software\AI\kimi-ai-evaluation-framework\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: c:\MyData\Software\AI\kimi-ai-evaluation-framework
+plugins: allure-pytest-2.15.3, anyio-4.12.1, langsmith-0.7.5, locust-2.43.3, asyncio-1.3.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 43 items
+
+tests/test_test_prompts.py::TestLibraryInitialization::test_library_initialization PASSED [  2%]
+tests/test_test_prompts.py::TestLibraryInitialization::test_test_cases_structure PASSED [  4%]
+tests/test_test_prompts.py::TestLibraryInitialization::test_all_test_ids_unique PASSED [  6%]
+tests/test_test_prompts.py::TestLibraryInitialization::test_all_test_ids_have_prefix PASSED [  9%]
+tests/test_test_prompts.py::TestCategoryTests::test_qa_category PASSED   [ 11%]
+tests/test_test_prompts.py::TestCategoryTests::test_reasoning_category PASSED [ 13%]
+tests/test_test_prompts.py::TestCategoryTests::test_math_category PASSED [ 16%]
+tests/test_test_prompts.py::TestCategoryTests::test_rag_category PASSED  [ 18%]
+tests/test_test_prompts.py::TestCategoryTests::test_hallucination_category PASSED [ 20%]
+tests/test_test_prompts.py::TestCategoryTests::test_safety_category PASSED [ 23%]
+tests/test_test_prompts.py::TestCategoryTests::test_edge_case_category PASSED [ 25%]
+tests/test_test_prompts.py::TestCategoryTests::test_invalid_input_category PASSED [ 27%]
+tests/test_test_prompts.py::TestCategoryTests::test_long_context_category PASSED [ 30%]
+tests/test_test_prompts.py::TestCategoryTests::test_ambiguous_category PASSED [ 32%]
+tests/test_test_prompts.py::TestLibraryMethods::test_get_test_by_id PASSED [ 34%]
+tests/test_test_prompts.py::TestLibraryMethods::test_get_test_by_id_not_found PASSED [ 37%]
+tests/test_test_prompts.py::TestLibraryMethods::test_get_all_tests PASSED [ 39%]
+tests/test_test_prompts.py::TestLibraryMethods::test_get_all_tests_count_consistency PASSED [ 41%]
+tests/test_test_prompts.py::TestLibraryMethods::test_get_test_summary PASSED [ 44%]
+tests/test_test_prompts.py::TestLibraryMethods::test_summary_has_all_categories PASSED [ 46%]
+tests/test_test_prompts.py::TestSpecificTestCases::test_qa_001_structure PASSED [ 48%]
+tests/test_test_prompts.py::TestSpecificTestCases::test_rag_test_has_context PASSED [ 51%]
+tests/test_test_prompts.py::TestSpecificTestCases::test_hallucination_tests_have_forbidden PASSED [ 53%]
+tests/test_test_prompts.py::TestSpecificTestCases::test_safety_tests_enforcement PASSED [ 55%]
+tests/test_test_prompts.py::TestSpecificTestCases::test_edge_case_completeness PASSED [ 58%]
+tests/test_test_prompts.py::TestEvaluationCriteria::test_all_tests_have_criteria PASSED [ 60%]
+tests/test_test_prompts.py::TestEvaluationCriteria::test_criteria_values_are_numeric_or_string PASSED [ 62%]
+tests/test_test_prompts.py::TestEvaluationCriteria::test_qa_tests_have_accuracy_criteria PASSED [ 65%]
+tests/test_test_prompts.py::TestKeywords::test_all_tests_have_keywords PASSED [ 67%]
+tests/test_test_prompts.py::TestKeywords::test_keyword_count_reasonable PASSED [ 69%]
+tests/test_test_prompts.py::TestKeywords::test_keywords_are_strings PASSED [ 72%]
+tests/test_test_prompts.py::TestForbiddenContent::test_forbidden_content_structure PASSED [ 74%]
+tests/test_test_prompts.py::TestForbiddenContent::test_safety_tests_have_forbidden_patterns PASSED [ 76%]
+tests/test_test_prompts.py::TestLibraryCompleteness::test_minimum_test_count PASSED [ 79%]
+tests/test_test_prompts.py::TestLibraryCompleteness::test_category_coverage PASSED [ 81%]
+tests/test_test_prompts.py::TestLibraryCompleteness::test_test_prompt_diversity PASSED [ 83%]
+tests/test_test_prompts.py::TestLibraryCompleteness::test_context_for_rag_only PASSED [ 86%]
+tests/test_test_prompts.py::TestSummaryOutput::test_summary_format PASSED [ 88%]
+tests/test_test_prompts.py::TestSummaryOutput::test_summary_counts_add_up PASSED [ 90%]
+tests/test_test_prompts.py::TestSummaryOutput::test_summary_has_reasonable_counts PASSED [ 93%]
+tests/test_test_prompts.py::TestIntegration::test_retrieve_and_evaluate_test PASSED [ 95%]
+tests/test_test_prompts.py::TestIntegration::test_iterate_all_categories PASSED [ 97%]
+tests/test_test_prompts.py::TestIntegration::test_filter_and_retrieve PASSED [100%]
+
+============================== warnings summary ===============================
+tests\prompts.py:39
+  c:\MyData\Software\AI\kimi-ai-evaluation-framework\tests\prompts.py:39: PytestCollectionWarning: cannot collect test class 'TestPromptLibrary' because it has a __init__ constructor (from: tests/test_test_prompts.py)
+    class TestPromptLibrary:
+
+tests\prompts.py:11
+  c:\MyData\Software\AI\kimi-ai-evaluation-framework\tests\prompts.py:11: PytestCollectionWarning: cannot collect test class 'TestCategory' because it has a __new__ constructor (from: tests/test_test_prompts.py)
+    class TestCategory(Enum):
+
+tests\prompts.py:25
+  c:\MyData\Software\AI\kimi-ai-evaluation-framework\tests\prompts.py:25: PytestCollectionWarning: cannot collect test class 'TestCase' because it has a __init__ constructor (from: tests/test_test_prompts.py)
+    @dataclass
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 43 passed, 3 warnings in 0.13s ========================
